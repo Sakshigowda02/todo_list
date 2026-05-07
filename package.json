@@ -1,0 +1,16 @@
+{
+  "name": "to-do-list-project",
+  "version": "1.0.0",
+  "description": "Premium Task Flow - Root Manager",
+  "scripts": {
+    "setup": "npm install && cd client && npm install && cd ../server && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "npx concurrently -n \"BACKEND,FRONTEND\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run server\" \"npm run client\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
